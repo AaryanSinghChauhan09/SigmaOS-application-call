@@ -18,15 +18,20 @@ fn fail(msg: impl std::fmt::Display) -> ExitCode {
     ExitCode::FAILURE
 }
 
-fn usage() -> ! {
-    eprintln!(
-        "usage: sigmaos-call [options] <app> [files/uris...]\n\
+const USAGE: &str = "usage: sigmaos-call [options] <app> [files/uris...]\n\
          \n\
          options:\n\
          \x20 --dry-run    print resolved argv without launching\n\
-         \x20 --dirs DIR   extra applications directory (repeatable)"
-    );
+         \x20 --dirs DIR   extra applications directory (repeatable)";
+
+fn usage() -> ! {
+    eprintln!("{USAGE}");
     std::process::exit(2);
+}
+
+fn help() -> ! {
+    println!("{USAGE}");
+    std::process::exit(0);
 }
 
 fn main() -> ExitCode {
@@ -36,7 +41,7 @@ fn main() -> ExitCode {
     let mut it = std::env::args().skip(1).peekable();
     while let Some(a) = it.next() {
         match a.as_str() {
-            "-h" | "--help" => usage(),
+            "-h" | "--help" => help(),
             "--dry-run" => dry_run = true,
             "--dirs" => match it.next() {
                 Some(d) => extra_dirs.extend(
