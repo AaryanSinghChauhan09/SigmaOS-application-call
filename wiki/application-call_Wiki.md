@@ -1,6 +1,6 @@
 # SigmaOS-application-call Component Wiki
 
-Application call component for SigmaOS
+launch desktop applications
 
 ## Overview
 
