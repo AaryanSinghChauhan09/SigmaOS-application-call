@@ -3,7 +3,7 @@ name = "SigmaOS-application-call"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Application call component for SigmaOS"
+description = "launch desktop applications"
 upstream = []
 
 [contract]
