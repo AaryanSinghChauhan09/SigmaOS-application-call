@@ -1,6 +1,6 @@
 # SigmaOS-application-call
 
-- **Description:** Application call component for SigmaOS
+- **Description:** launch desktop applications
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~551 non-empty LOC
 - **Tests:** `tests/` present

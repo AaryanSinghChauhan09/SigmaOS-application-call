@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Application call component for SigmaOS
+- **Description:** launch desktop applications
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-application-call` · Version `0.1.0` · Kind `common_lib` · Category `Developer Tools`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
