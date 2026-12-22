@@ -6,7 +6,7 @@ launch desktop applications
 
 SigmaOS-application-call is a SigmaOS component. **Language:** rust · **Tier:** 2 · **Stability:** beta
 
-**Provides:** `component`
+**Provides:** `sigmaos-application-call`
 
 **Depends on:** `SigmaOS-system`
 
